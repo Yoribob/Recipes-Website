@@ -29,20 +29,6 @@
   color: var(--cream);
 }
 
-.logoMark {
-  width: 34px;
-  height: 34px;
-  border-radius: 999px;
-  background: var(--saffron);
-  color: var(--bay);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.9rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 .brandName {
   font-family: var(--font-display);
   font-size: 1.2rem;

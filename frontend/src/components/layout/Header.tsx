@@ -77,9 +77,6 @@ export async function Header() {
     <header className={styles.header}>
       <div className={styles.inner}>
         <Link href="/" className={styles.brand}>
-          <span className={styles.logoMark} aria-hidden="true">
-            RW
-          </span>
           <span className={styles.brandName}>Recipes Website</span>
         </Link>
 

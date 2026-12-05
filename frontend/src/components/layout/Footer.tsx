@@ -46,9 +46,6 @@ export function Footer() {
         <nav className={styles.footerTop} aria-label="Footer">
           <div className={styles.brandBlock}>
             <Link href="/" className={styles.brand}>
-              <span className={styles.logoMark} aria-hidden="true">
-                RW
-              </span>
               <span className={styles.brandName}>Recipes Website</span>
             </Link>
           </div>
